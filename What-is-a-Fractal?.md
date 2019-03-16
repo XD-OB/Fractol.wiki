@@ -1,4 +1,4 @@
-Mandelbrot set: "_Self-similarity_ illustrated by image enlargements. This panel, no magnification.
+![Mandelbrot set](https://www.google.com/search?q=mandelbrot+set&client=ubuntu&hs=0ie&channel=fs&source=lnms&tbm=isch&sa=X&ved=0ahUKEwjInM3Az4fhAhWN5OAKHTmTDVwQ_AUIDigB&biw=1260&bih=949#imgrc=rcEsP2E0enebvM:)Mandelbrot set: "_Self-similarity_ illustrated by image enlargements. This panel, no magnification.
 The same fractal as above, magnified 6-fold. Same patterns reappear, making the exact scale being examined difficult to determine".
 
 In mathematics
